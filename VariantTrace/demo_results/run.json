@@ -1,0 +1,28 @@
+{
+  "tool_version": "0.1.0",
+  "pysam_version": "0.23.3",
+  "input_name": "demo.vcf",
+  "input_sha256": "52f26db19c9f3461e678a211bdb1dec3cfb1e9390eb067aa175c0ceb709e1da0",
+  "thresholds": {
+    "min_dp": 10,
+    "min_gq": 20,
+    "min_het_ab": 0.25,
+    "max_het_ab": 0.75,
+    "min_sample_rate": 0.8,
+    "min_site_rate": 0.8
+  },
+  "sample_count": 5,
+  "site_status_counts": {
+    "ELIGIBLE": 20,
+    "SITE_FILTER_FAILED": 1,
+    "SITE_FILTER_UNASSESSED": 1,
+    "UNSUPPORTED_ALLELES": 2
+  },
+  "eligible_calls": 100,
+  "raw_called": 96,
+  "passed": 82,
+  "raw_call_rate": 0.96,
+  "passing_call_rate": 0.82,
+  "samples_to_review": 1,
+  "sites_to_review": 1
+}
