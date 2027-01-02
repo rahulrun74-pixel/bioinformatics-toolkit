@@ -1,0 +1,6 @@
+sample_id,eligible_sites,raw_calls,passing_calls,raw_call_rate,passing_call_rate,mean_reported_depth,qc
+DEMO_A,20,20,19,1.0,0.95,32.15,OK
+DEMO_B,20,20,19,1.0,0.95,31.9,OK
+DEMO_C,20,20,19,1.0,0.95,31.9,OK
+DEMO_D,20,20,20,1.0,1.0,32.0,OK
+DEMO_LOW,20,16,5,0.8,0.25,18.125,REVIEW
